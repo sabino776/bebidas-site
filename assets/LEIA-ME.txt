@@ -1,0 +1,9 @@
+CONFIGURAR ANTES DE PUBLICAR
+1. js/produtos.js: lista de produtos (nome, descrição, preço, informações). Os PREÇOS SÃO EXEMPLOS: coloque os reais. Depois copie o arquivo para js/produtos.min.js.
+2. js/loja.js: troque WA (WhatsApp, formato 5511999999999), FRETE, GRATIS e STORE. Depois copie para js/loja.min.js.
+3. Troque CNPJ e contatos no rodapé e em contato.html.
+4. Fotos: confirme o direito de uso de cada imagem (fotos de divulgação das marcas ou de bancos de imagem podem exigir autorização). O ideal são fotos oficiais do distribuidor ou próprias.
+5. Informações dos produtos vieram só do que aparece nas fotos. Confira com a embalagem e o fornecedor.
+6. Regularize a loja (CNPJ, alvará, licenças) e revise os textos legais com um advogado.
+7. Sem pagamento online: o pedido vai por WhatsApp.
+8. Ao mudar arquivos, aumente a versão em service-worker.js (reserva-v3 para v4).
